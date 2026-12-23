@@ -1,11 +1,12 @@
 # ninja log v6
-72	1074	8191600889273960	D:/Project Neuro Snake/build/CTestTestfile.cmake	1cf5547b5f5db76b
+127	906	8197512041456131	D:/Project Neuro Snake/build/CTestTestfile.cmake	1cf5547b5f5db76b
 62	10464	8191600197522599	CMakeFiles/parity_test.dir/src/parity.cpp.obj	21b3ca7aa87a8fe7
+61	5668	8191600890495389	CMakeFiles/learning_test.dir/src/learning_test.cpp.obj	cc867741753cec4f
 80	14932	8191600197702483	CMakeFiles/parity_test.dir/src/model.cpp.obj	1b49a65f73e6b393
 19437	24899	8191600391271830	parity_test.exe	15521b56ada0960a
 112	14490	8191600198022506	CMakeFiles/game_test.dir/src/model.cpp.obj	cb9df8937943cada
-72	1074	8191600889324070	build.ninja	1cf5547b5f5db76b
-72	1074	8191600889273960	D:/Project Neuro Snake/build/cmake_install.cmake	1cf5547b5f5db76b
+127	906	8197512041616136	build.ninja	1cf5547b5f5db76b
+127	906	8197512041336107	D:/Project Neuro Snake/build/cmake_install.cmake	1cf5547b5f5db76b
 6471	16308	8191600261617024	CMakeFiles/snake_game.dir/src/game.cpp.obj	a60f1bd52656affe
 125	6469	8191600198152502	CMakeFiles/snake_game.dir/src/main.cpp.obj	8287c508b7cf26a
 92	15987	8191600197832482	CMakeFiles/game_test.dir/src/game_test.cpp.obj	ceecacf869ca963e
@@ -18,21 +19,12 @@
 26507	26793	8191600461973269	openmp_test.exe	904297fd7b84f737
 15987	25223	8191600356781746	CMakeFiles/snake_gui.dir/src/game.cpp.obj	acfa3b9631fffd1f
 16308	27257	8191600359991768	CMakeFiles/snake_gui.dir/src/model.cpp.obj	1a6577d17468c787
-14933	24094	8191600346241122	CMakeFiles/snake_gui.dir/src/gui.cpp.obj	247e880c948cc213
-27257	27697	8191600469475725	snake_gui.exe	7d82f7384147a70f
-36	311	8191600889324070	build.ninja	1cf5547b5f5db76b
-36	311	8191600889324070	D:/Project Neuro Snake/build/cmake_install.cmake	1cf5547b5f5db76b
-36	311	8191600889324070	D:/Project Neuro Snake/build/CTestTestfile.cmake	1cf5547b5f5db76b
-61	5668	8191600890495389	CMakeFiles/learning_test.dir/src/learning_test.cpp.obj	cc867741753cec4f
-47	6522	8191600890323989	CMakeFiles/snake_gui.dir/src/gui.cpp.obj	247e880c948cc213
-54	6845	8191600890415365	CMakeFiles/snake_gui.dir/src/learning.cpp.obj	e0f5b051546e92fc
-70	6880	8191600890577645	CMakeFiles/learning_test.dir/src/learning.cpp.obj	3359650fdd070257
-6846	7275	8191600958335413	snake_gui.exe	bb706153c9253470
-79	7808	8191600890627777	CMakeFiles/learning_test.dir/src/model.cpp.obj	2246c78deadf3d2c
-7808	8023	8191600967954514	learning_test.exe	8cd537ca4e66479a
-94	3299	8191601930676735	CMakeFiles/snake_gui.dir/src/gui.cpp.obj	247e880c948cc213
-3300	3639	8191601962737809	snake_gui.exe	bb706153c9253470
-80	8026	8191605506177420	CMakeFiles/snake_gui.dir/src/gui.cpp.obj	247e880c948cc213
-8027	8744	8191605585643846	snake_gui.exe	bb706153c9253470
 110	5593	8191605950709095	CMakeFiles/snake_gui.dir/src/gui.cpp.obj	247e880c948cc213
 5594	5984	8191606005525066	snake_gui.exe	bb706153c9253470
+54	6845	8191600890415365	CMakeFiles/snake_gui.dir/src/learning.cpp.obj	e0f5b051546e92fc
+70	6880	8191600890577645	CMakeFiles/learning_test.dir/src/learning.cpp.obj	3359650fdd070257
+79	7808	8191600890627777	CMakeFiles/learning_test.dir/src/model.cpp.obj	2246c78deadf3d2c
+7808	8023	8191600967954514	learning_test.exe	8cd537ca4e66479a
+27	695	8197512041616136	build.ninja	1cf5547b5f5db76b
+27	695	8197512041616136	D:/Project Neuro Snake/build/cmake_install.cmake	1cf5547b5f5db76b
+27	695	8197512041616136	D:/Project Neuro Snake/build/CTestTestfile.cmake	1cf5547b5f5db76b

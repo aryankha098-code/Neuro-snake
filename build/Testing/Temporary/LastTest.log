@@ -1,18 +1,18 @@
-Start testing: Dec 17 02:42 Pakistan Standard Time
+Start testing: Dec 23 22:46 Pakistan Standard Time
 ----------------------------------------------------------
 1/4 Testing: model_parity
 1/4 Test: model_parity
 Command: "D:/Project Neuro Snake/build/parity_test.exe" "D:/Project Neuro Snake/snake_cpp_models"
 Directory: D:/Project Neuro Snake/build
-"model_parity" start time: Dec 17 02:42 Pakistan Standard Time
+"model_parity" start time: Dec 23 22:46 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 PASS 70 cases; max feature error 0, max Q error 9.53674e-07
 <end of output>
-Test time =   0.20 sec
+Test time =   0.16 sec
 ----------------------------------------------------------
 Test Passed.
-"model_parity" end time: Dec 17 02:42 Pakistan Standard Time
+"model_parity" end time: Dec 23 22:46 Pakistan Standard Time
 "model_parity" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20,7 +20,7 @@ Test Passed.
 2/4 Test: game_rules
 Command: "D:/Project Neuro Snake/build/game_test.exe" "D:/Project Neuro Snake/tests/game_fixtures.json"
 Directory: D:/Project Neuro Snake/build
-"game_rules" start time: Dec 17 02:42 Pakistan Standard Time
+"game_rules" start time: Dec 23 22:46 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 PASS normal_and_reverse
@@ -39,10 +39,10 @@ PASS collision_on_food
 PASS dying_snake_body_still_collides
 14 notebook game fixtures passed
 <end of output>
-Test time =   0.24 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"game_rules" end time: Dec 17 02:42 Pakistan Standard Time
+"game_rules" end time: Dec 23 22:46 Pakistan Standard Time
 "game_rules" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -50,15 +50,15 @@ Test Passed.
 3/4 Test: openmp_parity
 Command: "D:/Project Neuro Snake/build/openmp_test.exe" "D:/Project Neuro Snake/snake_cpp_models"
 Directory: D:/Project Neuro Snake/build
-"openmp_parity" start time: Dec 17 02:42 Pakistan Standard Time
+"openmp_parity" start time: Dec 23 22:46 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 OpenMP and sequential agree for 70 observations
 <end of output>
-Test time =   0.19 sec
+Test time =   0.13 sec
 ----------------------------------------------------------
 Test Passed.
-"openmp_parity" end time: Dec 17 02:42 Pakistan Standard Time
+"openmp_parity" end time: Dec 23 22:46 Pakistan Standard Time
 "openmp_parity" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -66,16 +66,16 @@ Test Passed.
 4/4 Test: online_learning
 Command: "D:/Project Neuro Snake/build/learning_test.exe" "D:/Project Neuro Snake/build"
 Directory: D:/Project Neuro Snake/build
-"online_learning" start time: Dec 17 02:42 Pakistan Standard Time
+"online_learning" start time: Dec 23 22:46 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 Online learning checks passed
 <end of output>
-Test time =   0.07 sec
+Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"online_learning" end time: Dec 17 02:42 Pakistan Standard Time
+"online_learning" end time: Dec 23 22:46 Pakistan Standard Time
 "online_learning" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 17 02:42 Pakistan Standard Time
+End testing: Dec 23 22:46 Pakistan Standard Time

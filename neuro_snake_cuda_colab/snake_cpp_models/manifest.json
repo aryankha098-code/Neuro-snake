@@ -1,0 +1,96 @@
+{
+  "format_version": 1,
+  "grid_size": 40,
+  "trained_episodes": 1000,
+  "input_dim": 27,
+  "feature_names": [
+    "direction_UP",
+    "direction_DOWN",
+    "direction_LEFT",
+    "direction_RIGHT",
+    "danger_UP",
+    "danger_DOWN",
+    "danger_LEFT",
+    "danger_RIGHT",
+    "food_dx",
+    "food_dy",
+    "wall_UP",
+    "wall_DOWN",
+    "wall_LEFT",
+    "wall_RIGHT",
+    "free_ray_UP",
+    "free_ray_DOWN",
+    "free_ray_LEFT",
+    "free_ray_RIGHT",
+    "opponent_0_alive",
+    "opponent_0_dx",
+    "opponent_0_dy",
+    "opponent_1_alive",
+    "opponent_1_dx",
+    "opponent_1_dy",
+    "opponent_2_alive",
+    "opponent_2_dx",
+    "opponent_2_dy"
+  ],
+  "action_order": [
+    "UP",
+    "DOWN",
+    "LEFT",
+    "RIGHT"
+  ],
+  "reverse_action": [
+    1,
+    0,
+    3,
+    2
+  ],
+  "coordinate_system": "x increases right, y increases up; board indexed from 0",
+  "normalization": "offsets, wall distances, and ray lengths divided by grid_size - 1",
+  "opponent_order": "ascending snake ID, excluding self; alive, dx, dy per slot",
+  "danger_rule": "wall or occupied adjacent cell; current bodies including tails, excluding own head",
+  "ray_rule": "number of consecutive free cells until wall or currently occupied cell",
+  "food_absent": [
+    0.0,
+    0.0
+  ],
+  "dead_opponent": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "weight_layout": "kernel[input_index][output_index], bias[output_index]",
+  "layer_sizes": [
+    27,
+    64,
+    32,
+    4
+  ],
+  "activations": [
+    "relu",
+    "relu",
+    "linear"
+  ],
+  "tie_break": "lowest action index among valid actions",
+  "agents": [
+    {
+      "snake_id": 0,
+      "weights": "snake_0_weights.json",
+      "keras_model": "snake_0.keras"
+    },
+    {
+      "snake_id": 1,
+      "weights": "snake_1_weights.json",
+      "keras_model": "snake_1.keras"
+    },
+    {
+      "snake_id": 2,
+      "weights": "snake_2_weights.json",
+      "keras_model": "snake_2.keras"
+    },
+    {
+      "snake_id": 3,
+      "weights": "snake_3_weights.json",
+      "keras_model": "snake_3.keras"
+    }
+  ]
+}

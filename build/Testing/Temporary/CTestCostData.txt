@@ -1,5 +1,5 @@
-model_parity 14 0.0143344
-game_rules 13 0.018351
-openmp_parity 11 0.0168523
-online_learning 3 0.0248329
+model_parity 16 0.00974648
+game_rules 15 0.00232887
+openmp_parity 13 0.00992795
+online_learning 5 0.00497144
 ---
