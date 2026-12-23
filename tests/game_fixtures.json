@@ -1,0 +1,1956 @@
+[
+  {
+    "name": "normal_and_reverse",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "head": [
+            5,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              35
+            ],
+            [
+              37,
+              35
+            ]
+          ],
+          "head": [
+            35,
+            35
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [
+            [
+              5,
+              35
+            ],
+            [
+              4,
+              35
+            ],
+            [
+              3,
+              35
+            ]
+          ],
+          "head": [
+            5,
+            35
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [
+            [
+              35,
+              5
+            ],
+            [
+              36,
+              5
+            ],
+            [
+              37,
+              5
+            ]
+          ],
+          "head": [
+            35,
+            5
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              6,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "head": [
+            6,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              34,
+              35
+            ],
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              35
+            ]
+          ],
+          "head": [
+            34,
+            35
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [
+            [
+              6,
+              35
+            ],
+            [
+              5,
+              35
+            ],
+            [
+              4,
+              35
+            ]
+          ],
+          "head": [
+            6,
+            35
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [
+            [
+              34,
+              5
+            ],
+            [
+              35,
+              5
+            ],
+            [
+              36,
+              5
+            ]
+          ],
+          "head": [
+            34,
+            5
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "wall",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "head": [
+            0,
+            0
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": null,
+      "game_over": true,
+      "termination_reason": "All snakes are dead.",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "self_collision",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "head": [
+            5,
+            5
+          ],
+          "direction": 0,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": null,
+      "game_over": true,
+      "termination_reason": "All snakes are dead.",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 0,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "own_tail_vacates",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "head": [
+            5,
+            5
+          ],
+          "direction": 0,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "head": [
+            4,
+            5
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "own_tail_retained_when_eating",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        4,
+        5
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "head": [
+            5,
+            5
+          ],
+          "direction": 0,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": null,
+      "game_over": true,
+      "termination_reason": "All snakes are dead.",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 0,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "other_tail_vacates",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "head": [
+            4,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              6,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "head": [
+            6,
+            6
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      3,
+      3,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "head": [
+            5,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              7,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "head": [
+            7,
+            6
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "other_tail_retained",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        7,
+        6
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "head": [
+            4,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              6,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "head": [
+            6,
+            6
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      3,
+      3,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": [
+        9,
+        29
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              7,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "head": [
+            7,
+            6
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 1
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": true
+  },
+  {
+    "name": "head_to_head",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              10,
+              10
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "head": [
+            10,
+            10
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              10
+            ]
+          ],
+          "head": [
+            12,
+            10
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      3,
+      2,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": null,
+      "game_over": true,
+      "termination_reason": "All snakes are dead.",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "head_swap",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              10,
+              10
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "head": [
+            10,
+            10
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              11,
+              10
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              10
+            ]
+          ],
+          "head": [
+            11,
+            10
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      3,
+      2,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": null,
+      "game_over": true,
+      "termination_reason": "All snakes are dead.",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "other_body",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "head": [
+            4,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              6,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "head": [
+            6,
+            6
+          ],
+          "direction": 0,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "head": [
+            6,
+            7
+          ],
+          "direction": 0,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "dead_snake_body_ignored",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "head": [
+            4,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "head": [
+            5,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "grow_and_respawn",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        6,
+        5
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "head": [
+            5,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": [
+        9,
+        29
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              6,
+              5
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "head": [
+            6,
+            5
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 1
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": true
+  },
+  {
+    "name": "collision_on_food",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        11,
+        10
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              10,
+              10
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "head": [
+            10,
+            10
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              10
+            ]
+          ],
+          "head": [
+            12,
+            10
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [
+            [
+              20,
+              20
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              18,
+              20
+            ]
+          ],
+          "head": [
+            20,
+            20
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      3,
+      2,
+      3,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": [
+        11,
+        10
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [
+            [
+              21,
+              20
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              19,
+              20
+            ]
+          ],
+          "head": [
+            21,
+            20
+          ],
+          "direction": 3,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  },
+  {
+    "name": "dying_snake_body_still_collides",
+    "initial": {
+      "grid_size": 40,
+      "food": [
+        20,
+        20
+      ],
+      "game_over": false,
+      "termination_reason": "",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "head": [
+            0,
+            5
+          ],
+          "direction": 2,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "head": [
+            1,
+            4
+          ],
+          "direction": 0,
+          "alive": true,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "actions": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "expected": {
+      "grid_size": 40,
+      "food": null,
+      "game_over": true,
+      "termination_reason": "All snakes are dead.",
+      "snakes": [
+        {
+          "id": 0,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 1,
+          "body": [],
+          "head": null,
+          "direction": 0,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 2,
+          "body": [],
+          "head": null,
+          "direction": 3,
+          "alive": false,
+          "score": 0
+        },
+        {
+          "id": 3,
+          "body": [],
+          "head": null,
+          "direction": 2,
+          "alive": false,
+          "score": 0
+        }
+      ]
+    },
+    "food_respawned": false
+  }
+]

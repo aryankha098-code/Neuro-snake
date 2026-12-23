@@ -1,0 +1,10 @@
+D:/Project Neuro Snake/build-mpi/CMakeFiles/parity_test.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/game_test.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/snake_game.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/openmp_test.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/snake_mpi.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/snake_gui.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/learning_test.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/test.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/edit_cache.dir
+D:/Project Neuro Snake/build-mpi/CMakeFiles/rebuild_cache.dir

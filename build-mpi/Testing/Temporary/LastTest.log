@@ -1,0 +1,105 @@
+Start testing: Dec 17 02:37 Pakistan Standard Time
+----------------------------------------------------------
+1/5 Testing: model_parity
+1/5 Test: model_parity
+Command: "D:/Project Neuro Snake/build-mpi/parity_test.exe" "D:/Project Neuro Snake/snake_cpp_models"
+Directory: D:/Project Neuro Snake/build-mpi
+"model_parity" start time: Dec 17 02:37 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+PASS 70 cases; max feature error 0, max Q error 9.53674e-07
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"model_parity" end time: Dec 17 02:37 Pakistan Standard Time
+"model_parity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/5 Testing: game_rules
+2/5 Test: game_rules
+Command: "D:/Project Neuro Snake/build-mpi/game_test.exe" "D:/Project Neuro Snake/tests/game_fixtures.json"
+Directory: D:/Project Neuro Snake/build-mpi
+"game_rules" start time: Dec 17 02:37 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+PASS normal_and_reverse
+PASS wall
+PASS self_collision
+PASS own_tail_vacates
+PASS own_tail_retained_when_eating
+PASS other_tail_vacates
+PASS other_tail_retained
+PASS head_to_head
+PASS head_swap
+PASS other_body
+PASS dead_snake_body_ignored
+PASS grow_and_respawn
+PASS collision_on_food
+PASS dying_snake_body_still_collides
+14 notebook game fixtures passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"game_rules" end time: Dec 17 02:37 Pakistan Standard Time
+"game_rules" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/5 Testing: openmp_parity
+3/5 Test: openmp_parity
+Command: "D:/Project Neuro Snake/build-mpi/openmp_test.exe" "D:/Project Neuro Snake/snake_cpp_models"
+Directory: D:/Project Neuro Snake/build-mpi
+"openmp_parity" start time: Dec 17 02:37 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+OpenMP and sequential agree for 70 observations
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"openmp_parity" end time: Dec 17 02:37 Pakistan Standard Time
+"openmp_parity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/5 Testing: mpi_game_parity
+4/5 Test: mpi_game_parity
+Command: "C:/Program Files/Microsoft MPI/Bin/mpiexec.exe" "-n" "4" "D:/Project Neuro Snake/build-mpi/snake_mpi.exe" "D:/Project Neuro Snake/snake_cpp_models" "--verify"
+Directory: D:/Project Neuro Snake/build-mpi
+"mpi_game_parity" start time: Dec 17 02:37 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+mpi game: 300 turns
+Snake 0 score=1 alive=0
+Snake 1 score=1 alive=1
+Snake 2 score=1 alive=0
+Snake 3 score=4 alive=1
+Rank 0 inference ms: 1.4737
+Rank 0 collective wait/communication ms: 36.0068
+Elapsed ms: 225.325
+MPI actions matched sequential actions on every turn
+<end of output>
+Test time =   0.62 sec
+----------------------------------------------------------
+Test Passed.
+"mpi_game_parity" end time: Dec 17 02:37 Pakistan Standard Time
+"mpi_game_parity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/5 Testing: online_learning
+5/5 Test: online_learning
+Command: "D:/Project Neuro Snake/build-mpi/learning_test.exe" "D:/Project Neuro Snake/build-mpi"
+Directory: D:/Project Neuro Snake/build-mpi
+"online_learning" start time: Dec 17 02:37 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+Online learning checks passed
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"online_learning" end time: Dec 17 02:37 Pakistan Standard Time
+"online_learning" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 02:37 Pakistan Standard Time
